@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.88"
 description = "oco-agent: the commons' system for coordinating work"
-license = "MIT"
+license = "0BSD"
 publish = false
 
 [[bin]]

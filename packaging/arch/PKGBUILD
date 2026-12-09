@@ -9,7 +9,7 @@ pkgrel=1
 pkgdesc='Pull-based job runner: polls a git repo for jobs, runs them on real hardware, reports results through git'
 arch=('x86_64' 'aarch64')
 url='https://github.com/creation-guidelines/lab-agent'
-license=('MIT')
+license=('0BSD')
 depends=('ca-certificates')  # the system trust store: lab-agent talks HTTPS to GitHub and trusts the OS's CAs
 makedepends=('cargo')
 # ring (a transitive TLS dependency, via ureq) mixes C/assembly with Rust FFI; Arch's default LTO

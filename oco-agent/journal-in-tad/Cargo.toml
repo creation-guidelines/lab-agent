@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.88"
 description = "oco-agent's journal kept in tad tables: files you can read, text you can reshape, a table you can ask in SQL"
-license = "MIT"
+license = "0BSD"
 publish = false
 
 [dependencies]

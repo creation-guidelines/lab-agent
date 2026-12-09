@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.88"
 description = "What oco-agent would have done: an old agent's log, answered start by start"
-license = "MIT"
+license = "0BSD"
 publish = false
 
 [dependencies]
