@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.88"
 description = "oco-agent on GitHub: work asked for as files in a repository, drivers' beats as its Actions variables"
-license = "MIT"
+license = "0BSD"
 publish = false
 
 [dependencies]

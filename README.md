@@ -141,6 +141,6 @@ cargo clippy --all-targets --all-features -- -D warnings
 
 See [AGENTS.md](AGENTS.md) for how this repo is organized and the conventions it follows.
 
-## License
+## Licence
 
-MIT
+[0BSD](LICENSE).

@@ -3,7 +3,7 @@ name = "lab-agent"
 version = "0.1.54"
 edition = "2021"
 description = "Pull-based job runner: polls a git repo for jobs, runs them on real hardware, reports results through git."
-license = "MIT"
+license = "0BSD"
 
 [[bin]]
 name = "lab-agent"
