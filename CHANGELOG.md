@@ -1,6 +1,15 @@
 # Changelog
 
 All notable changes to lab-agent are documented here.
+## [0.1.55]
+
+
+### Miscellaneous
+- Licence is 0BSD, said once in a root LICENSE (practice licence-said-once) ([#223](https://github.com/creation-guidelines/lab-agent/pull/223)) ([33c4bd1])
+- LICENSE ([#225](https://github.com/creation-guidelines/lab-agent/pull/225)) ([8ce08cc])
+
+
+
 ## [0.1.54]
 
 
